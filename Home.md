@@ -1,1 +1,1 @@
-Welcome to the Twitch-Lurker wiki!
+See links on the sidebar.
