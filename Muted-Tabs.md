@@ -7,3 +7,4 @@ By default, Chrome does not allow users to unmute a tab if it was muted by an ex
 1. Navigate to `chrome://flags/#enable-tab-audio-muting` in the address bar.
 1. Set `Tab audio muting UI control` to `Enabled`.
 1. Close and relaunch Chrome for the updated setting to apply.
+1. Now, you can click the "muted sound" icon in the tab and it will toggle between muted/unmuted.
